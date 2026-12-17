@@ -1,0 +1,14 @@
+arithmetic/broadcast    6.626e-11
+matrix multiplication   1.049e-11
+batched matmul          1.898e-11
+vector dot product      4.220e-12
+matrix/vector           1.163e-11
+Linear                  3.176e-12
+ReLU                    5.999e-12
+Sigmoid                 3.295e-11
+Softmax weighted        1.949e-11
+Cross entropy           1.107e-11
+Binary cross entropy    2.202e-11
+shared graph            2.365e-11
+All 12 checks passed. Maximum relative error: 6.626e-11
+SGD update and gradient reset passed.

@@ -1,0 +1,26 @@
+{
+  "zero": {
+    "epoch_0_loss": 0.6931471805599453,
+    "epoch_5_loss": 0.6931471805599453,
+    "epoch_50_loss": 0.6931471805599453,
+    "epoch_100_loss": 0.6931471805599453,
+    "epoch_100_accuracy": 0.5,
+    "first_passing_epoch": null
+  },
+  "random": {
+    "epoch_0_loss": 0.9511620026538197,
+    "epoch_5_loss": 0.7235068281797125,
+    "epoch_50_loss": 0.15277947866773703,
+    "epoch_100_loss": 0.01586855953434626,
+    "epoch_100_accuracy": 1.0,
+    "first_passing_epoch": 18
+  },
+  "he": {
+    "epoch_0_loss": 0.7286510878844232,
+    "epoch_5_loss": 0.6558259504650248,
+    "epoch_50_loss": 0.0440971512897459,
+    "epoch_100_loss": 0.0019436053151286978,
+    "epoch_100_accuracy": 1.0,
+    "first_passing_epoch": 11
+  }
+}

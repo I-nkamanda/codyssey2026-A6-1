@@ -1,0 +1,8 @@
+{
+  "epochs": 1,
+  "train_rows": 12000,
+  "test_rows": 10000,
+  "correct": 9089,
+  "accuracy": 0.9089,
+  "seed": 42
+}
